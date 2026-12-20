@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GameForm.cs/GameForm.cs.csproj" Id="477510a5-6773-417c-b5ee-1e829b8ff1c1" />
+  <Project Path="Level/Level.csproj" Id="7adec05c-a604-41c0-896e-5203b41a7b82" />
+  <Project Path="игра змейка/игра змейка.csproj" Id="11c1222a-4527-48b2-8d34-d0000bc6266e" />
+</Solution>
